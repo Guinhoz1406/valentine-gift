@@ -1,0 +1,122 @@
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    background: linear-gradient(180deg, #07080f 0%, #12141f 100%);
+    color: #ffffff;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.game-container {
+    width: 100%;
+    max-width: 720px;
+}
+
+.quiz-card {
+    background: rgba(20, 24, 37, 0.96);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 24px;
+    padding: 28px;
+    box-shadow: 0 20px 80px rgba(0, 0, 0, 0.28);
+}
+
+.quiz-card h1 {
+    margin: 0 0 20px;
+    font-size: 34px;
+    text-align: center;
+}
+
+.quiz-header {
+    margin-bottom: 20px;
+}
+
+#questionNumber {
+    margin: 0 0 12px;
+    color: #9aa2c8;
+    font-size: 15px;
+}
+
+#questionText {
+    margin: 0;
+    font-size: 24px;
+    line-height: 1.4;
+}
+
+.answers {
+    display: grid;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.button {
+    width: 100%;
+    padding: 14px 18px;
+    font-size: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 14px;
+    background-color: rgba(255, 255, 255, 0.08);
+    color: #ffffff;
+    cursor: pointer;
+    transition: transform 150ms ease, background-color 150ms ease, border-color 150ms ease;
+}
+
+.button:hover:not(:disabled) {
+    transform: translateY(-1px);
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+.button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.secondary {
+    margin-top: 18px;
+}
+
+.answer-button.correct {
+    background-color: #1f8b4c;
+    border-color: #23a05a;
+}
+
+.answer-button.wrong {
+    background-color: #9c2a2a;
+    border-color: #d04c4c;
+}
+
+.feedback {
+    margin-top: 16px;
+    min-height: 22px;
+    color: #d1d5e0;
+}
+
+.final-text {
+    margin: 0;
+    color: #d4d9fb;
+    font-size: 18px;
+}
+
+#unlockBtn.enabled {
+    background-color: #0077d9;
+    border-color: #4aa2ff;
+}
+
+.quiz-footer {
+    margin-top: 18px;
+}
+
+#scoreText {
+    margin: 0;
+    font-size: 17px;
+}

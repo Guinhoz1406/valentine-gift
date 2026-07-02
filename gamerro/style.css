@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;700&display=swap');
+
+body{
+    font-family: 'Baloo 2', Arial, sans-serif;
+    background: linear-gradient(135deg, #FFEFF6 0%, #E8F8FF 100%);
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #3b2b35;
+}
+
+/* Cute, soft text styles */
+h1, h2, h3, p, a, button {
+    color: #3b2b35;
+    text-shadow: 0 1px 0 rgba(255,255,255,0.6);
+    letter-spacing: 0.4px;
+    line-height: 1.4;
+}
+
+p { 
+    font-size: 1.05rem;
+}
+
+button {
+    background: linear-gradient(180deg, #ffd1e6 0%, #ffb3d1 100%);
+    border: none;
+    padding: 10px 18px;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08), inset 0 -2px 0 rgba(0,0,0,0.03);
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.cute {
+    font-size: 1.1rem;
+    color: #6b3a4a;
+}
+
+/* Small responsive tweak */
+@media (max-width: 480px) {
+    body { padding: 12px; }
+    p { font-size: 1rem; }
+}
